@@ -27,4 +27,4 @@ A modern Notes App built with HTML, CSS, and JavaScript that allows users to cre
 ## 👨‍💻 Author
 **Sai Keerthi**
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/manikalasaikeerthi149-cell
